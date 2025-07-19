@@ -1,5 +1,5 @@
 [**Home**](Home)  
-[**Schedule**](Home#outcomes) <!--If structure for schedules is made, they could be moved to wiki-->  
+[**Schedule**](Home#course-schedule) <!--If structure for schedules is made, they could be moved to wiki-->  
 [**Syllabus**](C-S-240-Syllabus---Advanced-Software-Construction)  
 [**Pet Shop**](🐶-Pet-Shop)  
 
