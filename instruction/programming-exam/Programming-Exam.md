@@ -1,6 +1,6 @@
 🖥️ [Lecture Video](#videos)
 
-The programming exam is a re-creation of your [chess phase-0](♕-Phase-0-Chess-Moves) assignment, but under time constraints and without TA or other support. No resources are allowed except those described here.
+The programming exam is a re-creation of your [chess phase-0](♕-Phase-0-‐-Chess-Moves) assignment, but under time constraints and without TA or other support. No resources are allowed except those described here.
 
 You will take the exam as a Canvas quiz and will have 4 hours to complete the exam and answer the quiz questions, which consist mostly of uploading code and screenshots to demonstrate your work.
 
@@ -76,7 +76,7 @@ Make sure that you take time to do all of these steps before you start the actua
 
 Before taking the exam you should complete all of the steps in the chess phase-0 [getting started](Getting-Started-‐-Phase-0) document, except that you will give the repository a different name (`chess-programming-exam` is a good option). After you have submitted the programming exam, you are free to delete this additional repository. Before you start the exam, you should have an Intellij project with the provided starter code. You should make sure the project is able to compile and the tests run (but still all fail) before starting. Do not add any code, psuedocode, or notes to your project anywhere, this will be treated as cheating.
 
-You should also open the [Javadoc](https://docs.oracle.com/en/java/javase/21/docs/api/) in a web browser tab and the [chess phase-0 specification](♕-Phase-0-Chess-Moves) in another browser tab. You may also open [The Game of Chess](The-Game-of-Chess) github page referenced from the phase-0 specification. If you are taking the test during TA hours you can also have the help queue open. If you need to talk with a TA you can open Zoom for that purpose. All other programs should be closed so that you have only the approved programs open on your computer during the exam.
+You should also open the [Javadoc](https://docs.oracle.com/en/java/javase/21/docs/api/) in a web browser tab and the [chess phase-0 specification](♕-Phase-0-‐-Chess-Moves) in another browser tab. You may also open [The Game of Chess](The-Game-of-Chess) github page referenced from the phase-0 specification. If you are taking the test during TA hours you can also have the help queue open. If you need to talk with a TA you can open Zoom for that purpose. All other programs should be closed so that you have only the approved programs open on your computer during the exam.
 
 You may not open other tabs or access other information during the exam. This is designed to truly test that you have the capability to program the project.
 

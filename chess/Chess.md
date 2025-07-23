@@ -8,13 +8,13 @@ We use the game of chess to help you develop and demonstrate mastery during this
 
 | Phase            | Getting Started                         | Requirements                            | Video                                 | Description                                                    |
 | ---------------- | --------------------------------------- | --------------------------------------- | ------------------------------------- | -------------------------------------------------------------- |
-| 0. Chess moves   | [doc](Getting-Started-‐-Phase-0) | [doc](♕-Phase-0-Chess-Moves)     | [Moves](https://youtu.be/mTtK8iRXsZo) | Initial chess project.                                         |
-| 1. Chess game    | [doc](Getting-Started-‐-Phase-1)  | [doc](♕-Phase-1-Chess-Game)       |                                       | Creating the game.                                             |
-| 2. Server design | None                                    | [doc](♕-Phase-2-Chess-Server-Design) |                                       | Designing the chess server.                                    |
-| 3. Web API       | [doc](Getting-Started-‐-Phase-3)     | [doc](♕-Phase-3-Chess-Web-API)             |                                       | Creating an HTTP chess server.                                 |
-| 4. Database      | [doc](Getting-Started-‐-Phase-4)    | [doc](♕-Phase-4-Chess-Database)           |                                       | Persistently storing players, games, and authentication.       |
-| 5. Pregame       | [doc](Getting-Started-‐-Phase-5)     | [doc](♕-Phase-5-Chess-Pregame)             |                                       | Creating an command line interface (CLI) for the chess client. |
-| 6. Gameplay      | [doc](Getting-Started-‐-Phase-6)    | [doc](♕-Phase-6-Chess-Gameplay)           |                                       | Implementing gameplay with multiple players.                   |
+| 0. Chess moves   | [doc](Getting-Started-‐-Phase-0) | [doc](♕-Phase-0-‐-Chess-Moves)     | [Moves](https://youtu.be/mTtK8iRXsZo) | Initial chess project.                                         |
+| 1. Chess game    | [doc](Getting-Started-‐-Phase-1)  | [doc](♕-Phase-1-‐-Chess-Game)       |                                       | Creating the game.                                             |
+| 2. Server design | None                                    | [doc](♕-Phase-2-‐-Chess-Server-Design) |                                       | Designing the chess server.                                    |
+| 3. Web API       | [doc](Getting-Started-‐-Phase-3)     | [doc](♕-Phase-3-‐-Chess-Web-API)             |                                       | Creating an HTTP chess server.                                 |
+| 4. Database      | [doc](Getting-Started-‐-Phase-4)    | [doc](♕-Phase-4-‐-Chess-Database)           |                                       | Persistently storing players, games, and authentication.       |
+| 5. Pregame       | [doc](Getting-Started-‐-Phase-5)     | [doc](♕-Phase-5-‐-Chess-Pregame)             |                                       | Creating an command line interface (CLI) for the chess client. |
+| 6. Gameplay      | [doc](Getting-Started-‐-Phase-6)    | [doc](♕-Phase-6-‐-Chess-Gameplay)           |                                       | Implementing gameplay with multiple players.                   |
 
 ## Starter Code
 

@@ -23,7 +23,7 @@ The chess application components are demonstrated by the following diagram and d
 
 ## Application Programming Interface (API)
 
-As a first step for creating your design diagram, you need to carefully read the [Phase 3: Web API](♕-Phase-3-Chess-Web-API) requirements so that you can internalize what each of the server endpoints do. This will help you understand the purpose and structure of the classes you are designing in this phase.
+As a first step for creating your design diagram, you need to carefully read the [Phase 3: Web API](♕-Phase-3-‐-Chess-Web-API) requirements so that you can internalize what each of the server endpoints do. This will help you understand the purpose and structure of the classes you are designing in this phase.
 
 The server endpoints are summarized below, but it is critical that you completely understand their purpose, the data they expect, and the data that they return.
 
@@ -51,7 +51,7 @@ These objects represent the core of what you are passing between your server, se
 
 ## Creating Sequence Diagrams
 
-Based upon your understanding of the requirements provided by [Phase 3](♕-Phase-3-Chess-Web-API) you now must create a sequence diagram for each endpoint that demonstrates the flow of interactions between your application objects. The diagram must include the successful happy path flow for each endpoint. You may also include error paths; doing so will likely be more helpful in preparing for Phase 3, but you will not lose points for not including error cases. You will need to at least consider error cases, as checking for some errors requires calls between layers which you are required to represent. For example, during registration we don't want to create a user with a username that's already taken, so there is a check for that in the starter diagram.
+Based upon your understanding of the requirements provided by [Phase 3](♕-Phase-3-‐-Chess-Web-API) you now must create a sequence diagram for each endpoint that demonstrates the flow of interactions between your application objects. The diagram must include the successful happy path flow for each endpoint. You may also include error paths; doing so will likely be more helpful in preparing for Phase 3, but you will not lose points for not including error cases. You will need to at least consider error cases, as checking for some errors requires calls between layers which you are required to represent. For example, during registration we don't want to create a user with a username that's already taken, so there is a check for that in the starter diagram.
 
 ### SequenceDiagram.Org
 

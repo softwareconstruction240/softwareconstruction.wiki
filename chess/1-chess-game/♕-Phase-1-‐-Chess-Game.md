@@ -98,7 +98,7 @@ This is a special move taken by a Pawn in response to your opponent double movin
 
 ## Object Overrides
 
-Since `ChessGame` is responsible for storing game data, it requires proper equality evaluation methods. Just as in Phase 0, you must override the `equals()` and `hashCode()` methods for the `ChessGame` class. Refer to [Phase 0: Object Overrides](♕-Phase-0-Chess-Moves#object-overrides) for additional details on implementing these methods correctly.
+Since `ChessGame` is responsible for storing game data, it requires proper equality evaluation methods. Just as in Phase 0, you must override the `equals()` and `hashCode()` methods for the `ChessGame` class. Refer to [Phase 0: Object Overrides](♕-Phase-0-‐-Chess-Moves#object-overrides) for additional details on implementing these methods correctly.
 
 ## Code Quality
 
