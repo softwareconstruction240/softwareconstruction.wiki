@@ -71,6 +71,8 @@ Even though your client does not implement gameplay yet, make sure that you can 
 
 - [Console UI](Console-User-Interface-(UI)): Reading from the keyboard and writing out fancy text.
 - [Web API](Web-API#web-client): Making HTTP client requests.
+- [Single Responsibility Principle](Design-Principles#single-responsibility-principle): Organizing many client files into comprehensible units.
+- [Pet Shop](🐶-Pet-Shop): REPL implementation.
 
 ### Tips for using Unicode chess characters
 
@@ -162,7 +164,9 @@ To pass off this assignment, first submit your work to the course [auto-grading]
 
 ### Grading Rubric
 
-> [!NOTE] You can receive 4 points of extra credit by first receiving 100% from the autograder and then completing an in-person pass off before the final due date.
+> [!NOTE]
+>
+> You can receive 4 points of extra credit by first receiving 100% from the autograder and then completing an in-person pass off before the final due date.
 
 | Category       | Criteria                                                                                                                                                                                        |       Points |
 | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: |
@@ -172,7 +176,7 @@ To pass off this assignment, first submit your work to the course [auto-grading]
 | Unit Tests     | All test cases pass<br/>Each public method on the Server Facade class has two test cases, one positive test and one negative test<br/>Every test case includes an Assert statement of some type |           25 |
 |                | **Total**                                                                                                                                                                                       |      **155** |
 
-## <a name="videos"></a>Videos (38:10)
+## Videos
 
 - 🎥 [Phase 5 Introduction (8:11)](https://byu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e2c9d2f-5a74-4b60-989e-b19a0150a134) - [[transcript]](https://github.com/user-attachments/files/17805362/CS_240_Phase_5_Chess_UI_Demo_Transcript.pdf)
 - 🎥 [Read-Eval-Print-Loop (REPL) (8:11)](https://byu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=29364420-9c98-4778-ba7a-b19a015380c7) - [[transcript]](https://github.com/user-attachments/files/17805365/CS_240_Read_Eval_Print_Loop_.REPL._Transcript.pdf)

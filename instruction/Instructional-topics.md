@@ -10,6 +10,8 @@ The course content is divided into multiple topics that you should strive to mas
 
 - [Introduction](Introduction)
 - [Git](Git)
+- [Chess](Chess)
+- [Pet Shop](🐶-Pet-Shop)
 - ☑ [Chess GitHub Repository](♕-Chess-GitHub-Repository)
 - [Programming Exam](Programming-Exam)
 

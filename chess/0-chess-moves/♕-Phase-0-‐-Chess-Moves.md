@@ -140,7 +140,7 @@ To understand why we need to override the `equals()` and `hashCode()` methods, s
 
 ## Testing
 
-The test cases found in `src/test/java/passoff/chess/piece` contain a collection of tests that assert the correct movement of individual pieces.
+The test cases found in `src/test/java/passoff/chess` contain a collection of tests that assert the correct movement of individual pieces.
 
 To run the tests, you can click the play icon next to an individual test, or you can right click on a package or class and select `Debug` or `Debug Tests in …`
 
@@ -148,7 +148,9 @@ To run the tests, you can click the play icon next to an individual test, or you
 
 ## Recommended Development Process
 
-For this project, you are free to implement the classes described above in whatever order you choose. However, it is suggested that you follow the principles of test driven development. Each test is designed for a specific aspect of the overall project. You should look at what each test needs to function, and build piece by piece to the functionality of the project. A good process for this is to:
+For this project, you are free to implement the classes described above in whatever order you choose. However, it is suggested that you follow the principles of test driven development. Each test is designed for a specific aspect of the overall project. You should look at what each test needs to function, and build piece by piece to the functionality of the project.
+
+A good process for this is to:
 
 - Identify a test that you feel is the simplest or next in the process.
 - Add the code for the functionality
@@ -185,12 +187,8 @@ To pass off this assignment use the course [auto-grading](https://cs240.click/) 
 | Functionality  | All pass off test cases succeed                                                                   |          125 |
 |                | **Total**                                                                                         |      **125** |
 
-## <a name="videos"></a>Videos (21:22)
+## Videos
 
-> [!NOTE]
->
-> The "Phase 0 Overview" video contains some outdated setup information. Between timestamps 0:51 and 2:40, an older and more complicated way of setting up the repo is demonstrated. This section of the video can be skipped.
-
-- 🎥 [Phase 0 Overview (15:51)](https://youtu.be/mTtK8iRXsZo) - [transcript]
+- 🎥 [Phase 0 Overview (21.17)](https://youtu.be/mTtK8iRXsZo) - transcript
 - 🎥 [Phase 0 Design Tips (5:31)](https://byu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=88653eac-78a8-4f59-a12a-b170014f61f1) - [[transcript]](https://github.com/user-attachments/files/17706812/CS_240_Phase_0_Design_Tips_Transcript.pdf)
 - 🎥 [Phase 0 Creating Chess GitHub Repository (4:34)](https://www.loom.com/share/2b2dd64e7b524b3f9b396318cf140159?sid=a6c1b75f-a73f-455e-976c-ba19052117a6) - [[transcript]](creating-chess-github-repo-transcript.txt)
