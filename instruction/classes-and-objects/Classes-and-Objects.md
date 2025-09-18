@@ -208,3 +208,7 @@ public static void main(String[] args) {
 📁 [Override Example](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/example-code/OverrideExample)
 
 📁 [Static Example](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/example-code/StaticExample)
+
+## Lecture files
+
+📁 [Lecture Files](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/lecture-files)

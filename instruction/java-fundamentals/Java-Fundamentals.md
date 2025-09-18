@@ -414,3 +414,7 @@ public class ScannerExample {
 📁 [Packages Imports](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/java-fundamentals/example-code/06-packages-imports)
 
 📁 [Input Output](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/java-fundamentals/example-code/07-input-output)
+
+## Lecture files
+
+📁 [Lecture Files](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/java-fundamentals/lecture-files)
