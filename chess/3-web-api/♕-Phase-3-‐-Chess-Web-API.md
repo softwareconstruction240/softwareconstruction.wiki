@@ -1,5 +1,4 @@
 - [Chess Application Overview](Chess)
-- [Getting Started](Getting-Started-‐-Phase-3)
 - 🖥️ [Slides: Server Implementation Tips](https://docs.google.com/presentation/d/1am-_YWoZ1AX5_oZZAORjzsLbb8dy0_2S)
 - 🖥️ [Videos](#videos)
 - [TA Tips](Chess-Tips#phase-3---web-api): A collection of common problems for this phase
@@ -7,6 +6,11 @@
 In this phase, you will create your Chess server and implement seven HTTP endpoints that the chess client will use to communicate with your server. This will include creating your server, service, and data access classes. You will also write unit tests for your service classes.
 
 ![Sever class structure](chess/3-web-api/server-class-structure.png)
+
+
+## Getting Started
+Complete the [Getting Started](Getting-Started-‐-Phase-3) instructions before working on this phase.
+
 
 ## Required HTTP Endpoints
 

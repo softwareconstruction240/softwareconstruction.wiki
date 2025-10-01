@@ -1,5 +1,4 @@
 - [Chess Application Overview](Chess)
-- [Getting Started](Getting-Started-‐-Phase-6)
 - 🖥️ [Videos](#videos)
 - [TA Tips](Chess-Tips#phase-6---gameplay): A collection of common problems for this phase
 
@@ -8,6 +7,11 @@ For the final part of the Chess Project, you will implement gameplay. Gameplay w
 ![client design](chess/6-gameplay/client-design.png)
 
 _Figure 1: Recommended Chess Client Design_
+
+
+## Getting Started
+Complete the [Getting Started](Getting-Started-‐-Phase-6) instructions before working on this phase.
+
 
 ## Gameplay Functionality
 

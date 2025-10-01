@@ -1,5 +1,4 @@
 - [Chess Application Overview](Chess)
-- [Getting Started](Getting-Started-‐-Phase-0)
 - 🖥️ [Videos](#videos)
 - [TA Tips](Chess-Tips#phase-0---chess-moves): A collection of common problems for this phase
 
@@ -8,6 +7,9 @@ In this part of the Chess Project, you will implement a basic representation of 
 > [!NOTE]
 >
 > Review the [Game of Chess](The-Game-of-Chess) instruction to learn how to set up the board and how each of the pieces move.
+
+## Getting Started
+Complete the [Getting Started](Getting-Started-‐-Phase-0) instructions before working on this phase.
 
 ## Starter Code
 
