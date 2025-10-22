@@ -51,8 +51,8 @@ The course content is divided into multiple topics that you should strive to mas
 - [MySQL](MySQL)
 - [SQL](Relational-Databases---SQL)
 - [JDBC](Relational-Databases---JDBC)
-- ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
 - [Securing Passwords](Securing-Passwords)
+- ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
 - [Logging](Logging)
 - [Debugging](Debugging)
 - [Defensive Programming](Defensive-Programming)
@@ -74,6 +74,6 @@ The course content is divided into multiple topics that you should strive to mas
 
 ### Legend
 
-| Icon | Meaning                                    |
-| ---- | ------------------------------------------ |
+| Icon | Meaning                                      |
+| ---- | -------------------------------------------- |
 | ☑    | Assignments requiring submission for grading |
