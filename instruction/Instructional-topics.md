@@ -4,6 +4,11 @@ The course content is divided into multiple topics that you should strive to mas
 >
 > Make sure you observe the due dates specified in Canvas for each of the course assignments.
 
+## Course info
+
+- [Syllabus](C-S-240-Syllabus---Advanced-Software-Construction)
+- [Instruction topics](Instructional-topics)
+
 ## Getting Started
 
 - [Introduction](Introduction)
