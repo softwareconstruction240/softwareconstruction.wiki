@@ -14,8 +14,8 @@ The content for this course is represented by the following parts.
 - [Instruction](Instructional-topics) - Course topics
 - [Chess](Chess) - Instructions for building your application
 - [Pet Shop](🐶-Pet-Shop) - Demonstration application
-- [📅 Schedule Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/../schedule/winter2026-wilkerson.md)
-- [📅 Schedule Professor Jensen](https://github.com/softwareconstruction240/softwareconstruction/blob/main/../schedule/winter2026-jensen.md)
+- [📅 Schedule Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-wilkerson.md)
+- [📅 Schedule Professor Jensen](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-jensen.md)
 
 ## Outcomes
 
