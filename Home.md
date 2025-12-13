@@ -14,14 +14,8 @@ The content for this course is represented by the following parts.
 - [Instruction](Instructional-topics) - Course topics
 - [Chess](Chess) - Instructions for building your application
 - [Pet Shop](🐶-Pet-Shop) - Demonstration application
-- **Canvas** - Submit assignments and tests
-
-## Course Schedule
-
-Although assignment due dates are the same for all sections, the lecture schedule may vary by instructor.
-
-- [Schedule for Dr. Rodham's Sections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/fall2025-rodham.md)
-- [Schedule for Professor Jensen's Sections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/fall2025.md)
+- [📅 Schedule Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/../schedule/winter2026-wilkerson.md)
+- [📅 Schedule Professor Jensen](https://github.com/softwareconstruction240/softwareconstruction/blob/main/../schedule/winter2026-jensen.md)
 
 ## Outcomes
 
