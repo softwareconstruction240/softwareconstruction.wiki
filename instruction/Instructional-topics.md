@@ -6,6 +6,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Instruction topics](Instructional-topics)
 - [Schedule Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-wilkerson.md)
 - [Schedule Professor Jensen](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-jensen.md)
+- [Asking questions](Asking-questions)
 
 ## Getting Started
 
