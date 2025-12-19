@@ -16,10 +16,12 @@ The course content is divided into multiple topics that you should strive to mas
 - [Pet Shop](🐶-Pet-Shop)
 - ☑ [Chess GitHub Repository](♕-Chess-GitHub-Repository)
 - [Programming Exam](Programming-Exam)
+- [TA Tips](Chess-Tips)
 
 ## Object Oriented Programming
 
 - [Java Fundamentals](Java-Fundamentals)
+- [Phase 0: Getting Started](Getting-Started-‐-Phase-0)
 - ☑ [Phase 0: Chess Moves](♕-Phase-0-‐-Chess-Moves)
 - [Java Object Class](Java-Object-Class)
 - [Classes and Objects](Classes-and-Objects)
@@ -31,6 +33,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Object Oriented Design](Object-Oriented-Design)
 - [Design Principles](Design-Principles)
 - [Java Inner Classes](Java-Inner-Classes)
+- [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
 - [Java Input and Output (IO)](Java-Input-and-Output-(IO))
 - [Java Generics](Java-Generics)
@@ -43,6 +46,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [HTTP](Hypertext-Transfer-Protocol)
 - [cURL](cURL)
 - [Web API](Web-API)
+- [Phase 3: Getting Started](Getting-Started-‐-Phase-3)
 - ☑ [Phase 3: Chess Web API](♕-Phase-3-‐-Chess-Web-API)
 - [Writing Quality Code](Writing-Quality-Code)
 - [Style Checking](Style-Checking)
@@ -56,6 +60,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [SQL](Relational-Databases---SQL)
 - [JDBC](Relational-Databases---JDBC)
 - [Securing Passwords](Securing-Passwords)
+- [Phase 4: Getting Started](Getting-Started-‐-Phase-4)
 - ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
 - [Logging](Logging)
 - [Debugging](Debugging)
@@ -64,8 +69,10 @@ The course content is divided into multiple topics that you should strive to mas
 ## Client
 
 - [Console UI](Console-User-Interface-(UI))
+- [Phase 5: Getting Started](Getting-Started-‐-Phase-5)
 - ☑ [Phase 5: Chess Pregame](♕-Phase-5-‐-Chess-Pregame)
 - [WebSocket](WebSocket)
+- [Phase 6: Getting Started](Getting-Started-‐-Phase-6)
 - ☑ [Phase 6: Chess Gameplay](♕-Phase-6-‐-Chess-Gameplay)
 - [Computer Security](Computer-Security)
 - [Concurrency](Concurrency-and-Multi-threaded-Programming)
