@@ -4,8 +4,8 @@ The course content is divided into multiple topics that you should strive to mas
 
 - [Syllabus](C-S-240-Syllabus---Advanced-Software-Construction)
 - [Instruction topics](Instructional-topics)
-- [Schedule Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-wilkerson.md)
-- [Schedule Professor Jensen](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-jensen.md)
+- [Schedule: Dr. Rodham](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-rodham.md)
+- [Schedule: Dr. Wilkerson](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/winter2026-wilkerson.md)
 - [Asking questions](Asking-questions)
 
 ## Getting Started
