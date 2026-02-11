@@ -15,7 +15,7 @@ Students in online sections should watch all videos for all topics, including th
 |     |  8  | Wed Feb 4  | [Design Principles](Design-Principles) |  | _Due: Feb 6_ - [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game) |
 |  6  |  9  | Mon Feb 9  | [`Phase 2: Chess Design`](♕-Phase-2-‐-Chess-Server-Design) |  |  |
 |     | 10  | Wed Feb 11 | [HTTP](Hypertext-Transfer-Protocol)<br /> [Curl](cURL) |  | _Due: Feb 12_ - [Phase 2: Chess Design](♕-Phase-2-‐-Chess-Server-Design) |
-|  7  | 11  | Tue Feb 17 | Monday Instruction<br/> [Web API](Web-API)<br/>[`Phase 3: Chess Web-API`](♕-Phase-3-‐-Chess-Web-API)  |  |  |
+|  7  | 11  | Tue Feb 17 | Monday Instruction<br/> [Web API](Web-API)<br/>[`Phase 3: Chess Web-API`](♕-Phase-3-‐-Chess-Web-API)<br/>[PetShop](🐶-Pet-Shop) |  |  |
 |     | 12  | Wed Feb 18 | [Writing Quality Code](Writing-Quality-Code)<br /> [Code Style Checker](Style-Checking) |  |  |
 |  8  | 13  | Mon Feb 23 | [Unit Testing](Unit-Testing)<br /> [Code Coverage](Code-Coverage)  |  |  |
 |     | 14  | Wed Feb 25 | [Relational Databases: Model](Relational-Databases---The-Relational-Model)<br /> [Relational Databases: SQL](Relational-Databases---SQL) |  |  |
