@@ -4,8 +4,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 - [Syllabus](C-S-240-Syllabus---Advanced-Software-Construction)
 - [Instruction topics](Instructional-topics)
-- [Schedule: Dr. Rodham](Winter-2026-Schedule---Dr.-Rodham)
-- [Schedule: Dr. Wilkerson](Winter-2026-Schedule---Dr.-Wilkerson)
+- [Schedule: Dr. Wilkerson](Spring-2026-Schedule---Dr.-Wilkerson)
 - [Asking questions](Asking-questions)
 
 ## Getting Started
