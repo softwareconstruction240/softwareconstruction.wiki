@@ -9,7 +9,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Getting Started
 
-- [Introduction](Introduction)
+- [Introduction](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/introduction/introduction.md)
 - [Git](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/git/git.md)
 - [Chess](Chess)
 - [Pet Shop](🐶-Pet-Shop)
@@ -25,7 +25,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Object Class](Java-Object-Class)
 - [Classes and Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/classes-and-objects.md)
 - [Java Records](Java-Records)
-- [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
+- [Interfaces and Abstract Classes](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/interfaces-abstract-classes/interfaces-and-abstract-classes.md)
 - [Copying Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/copying-objects/copying-objects.md)
 - [Java Exceptions](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/exceptions/exceptions.md)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
