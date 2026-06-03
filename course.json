@@ -225,10 +225,14 @@
           "path": "instruction/engineering-principles/engineering-principles.md",
           "id": "0ddaf305-5eaa-459d-971b-cf7edd32c411",
           "interactions": [
-            "67aa812b-3ffe-4983-bcd8-384be776b015"
+            "67aa812b-3ffe-4983-bcd8-384be776b015",
+            "ocp-001",
+            "lsp-001",
+            "isp-concept-check",
+            "98dc3090-8c9a-4f25-8102-05e4b8dd919f"
           ],
           "description": "",
-          "commit": "a130d3ffada93de42cfba73d595f234241c29b86"
+          "commit": "39fcab0a014fc73e1869596b32845a68896cd866"
         }
       ]
     },
