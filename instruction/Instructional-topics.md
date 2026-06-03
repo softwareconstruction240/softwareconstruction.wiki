@@ -67,7 +67,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Client
 
-- [Console UI](Console-User-Interface-(UI))
+- [Console UI](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/console-ui/console-ui.md)
 - [Phase 5: Getting Started](Getting-Started-‐-Phase-5)
 - ☑ [Phase 5: Chess Pregame](♕-Phase-5-‐-Chess-Pregame)
 - [WebSocket](WebSocket)
