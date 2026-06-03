@@ -26,7 +26,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Classes and Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/classes-and-objects.md)
 - [Java Records](Java-Records)
 - [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
-- [Copying Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/copying-objects/copying-objects.md)
+- [Copying Objects](Copying-Objects)
 - [Java Exceptions](Java-Exceptions)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
