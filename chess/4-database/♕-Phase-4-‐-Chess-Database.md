@@ -46,7 +46,7 @@ The `DatabaseManager` class has a method for creating a database if it does not 
 
 The [Pet Shop](https://github.com/softwareconstruction240/softwareconstruction/blob/main/petshop/server/src/main/dataaccess/MySqlDataAccess.java) provides an example of how to initialize your database on start up if you are wondering how this is done.
 
-Note that once your code creates the tables for the first time, changing your `CREATE TABLE` statements will **not** actually affect the existing table definitions. See the [Altering Tables](Relational-Databases---SQL#altering-tables) instruction for more information.
+Note that once your code creates the tables for the first time, changing your `CREATE TABLE` statements will **not** actually affect the existing table definitions. See the [Altering Tables](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-sql/db-sql.md#altering-tables) instruction for more information.
 
 ## Password Hashing
 
@@ -91,7 +91,7 @@ You will want to carefully consider the need for a Gson type adapter when you do
 - [JSON and Serialization](JSON-and-Serialization): Serialization objects to the database.
 - [Relational Databases](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-model/db-model.md): How relational databases work.
 - [MYSQL](MySQL): Getting MySQL installed.
-- [SQL](Relational-Databases---SQL): Using SQL statements.
+- [SQL](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-sql/db-sql.md): Using SQL statements.
 - [JDBC](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-jdbc/db-jdbc.md): Using SQL from Java including type adapters.
 - [Liskov Substitution Principle](Design-Principles#liskov-substitution-principle): Fully implementing DAO interfaces.
 - [Pet Shop](🐶-Pet-Shop): Multiple DataAccess implementations.
