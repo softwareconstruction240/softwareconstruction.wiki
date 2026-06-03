@@ -5,7 +5,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Syllabus](C-S-240-Syllabus---Advanced-Software-Construction)
 - [Instruction topics](Instructional-topics)
 - [Schedule: Dr. Wilkerson](Spring-2026-Schedule---Dr.-Wilkerson)
-- [Asking questions](Asking-questions)
+- [Asking questions](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/askingQuestions/askingQuestions.md)
 
 ## Getting Started
 
