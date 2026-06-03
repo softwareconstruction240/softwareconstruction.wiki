@@ -30,7 +30,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Exceptions](Java-Exceptions)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
-- [Design Principles](Design-Principles)
+- [Design Principles](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md)
 - [Java Inner Classes](Java-Inner-Classes)
 - [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
@@ -63,7 +63,7 @@ The course content is divided into multiple topics that you should strive to mas
 - ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
 - [Logging](Logging)
 - [Debugging](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/debugging/debugging.md)
-- [Defensive Programming](Defensive-Programming)
+- [Defensive Programming](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/defensive-programming/defensive-programming.md)
 
 ## Client
 
