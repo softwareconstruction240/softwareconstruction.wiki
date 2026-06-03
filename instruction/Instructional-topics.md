@@ -28,7 +28,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
 - [Copying Objects](Copying-Objects)
 - [Java Exceptions](Java-Exceptions)
-- [Java Collections](Java-Collections)
+- [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
 - [Design Principles](Design-Principles)
 - [Java Inner Classes](Java-Inner-Classes)
@@ -50,7 +50,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Writing Quality Code](Writing-Quality-Code)
 - [Style Checking](Style-Checking)
 - [Unit Testing](Unit-Testing)
-- [Code Coverage](Code-Coverage)
+- [Code Coverage](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/code-coverage/code-coverage.md)
 
 ## Database
 
