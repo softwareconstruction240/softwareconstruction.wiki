@@ -54,7 +54,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Database
 
-- [Relational Model](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-model/db-model.md)
+- [Relational Model](Relational-Databases---The-Relational-Model)
 - [MySQL](MySQL)
 - [SQL](Relational-Databases---SQL)
 - [JDBC](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-jdbc/db-jdbc.md)

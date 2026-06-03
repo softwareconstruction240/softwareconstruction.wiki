@@ -89,7 +89,7 @@ You will want to carefully consider the need for a Gson type adapter when you do
 ## Relevant Instruction Topics
 
 - [JSON and Serialization](JSON-and-Serialization): Serialization objects to the database.
-- [Relational Databases](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-model/db-model.md): How relational databases work.
+- [Relational Databases](Relational-Databases---The-Relational-Model): How relational databases work.
 - [MYSQL](MySQL): Getting MySQL installed.
 - [SQL](Relational-Databases---SQL): Using SQL statements.
 - [JDBC](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-jdbc/db-jdbc.md): Using SQL from Java including type adapters.
