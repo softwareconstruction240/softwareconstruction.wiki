@@ -23,7 +23,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Phase 0: Getting Started](Getting-Started-‐-Phase-0)
 - ☑ [Phase 0: Chess Moves](♕-Phase-0-‐-Chess-Moves)
 - [Java Object Class](Java-Object-Class)
-- [Classes and Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/classes-and-objects.md)
+- [Classes and Objects](Classes-and-Objects)
 - [Java Records](Java-Records)
 - [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
 - [Copying Objects](Copying-Objects)
