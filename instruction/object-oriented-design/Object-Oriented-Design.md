@@ -140,9 +140,6 @@ classDiagram
     Object --> Object : has-a
 ```
 
-
-![Ultimate Object](instruction/object-oriented-design/ultimateObject.jpg)
-
 ## Things to Understand
 
 - First understand the application domain
