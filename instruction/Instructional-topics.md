@@ -73,7 +73,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [WebSocket](WebSocket)
 - [Phase 6: Getting Started](Getting-Started-‐-Phase-6)
 - ☑ [Phase 6: Chess Gameplay](♕-Phase-6-‐-Chess-Gameplay)
-- [Computer Security](Computer-Security)
+- [Computer Security](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/computer-security/computer-security.md)
 - [Concurrency](Concurrency-and-Multi-threaded-Programming)
 - [Command line tools](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/command-line-builds/command-line-builds.md)
 - [AWS Chess Server](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/aws-chess-server/aws-chess-server.md)

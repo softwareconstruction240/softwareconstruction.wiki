@@ -3,7 +3,7 @@
 This exam covers the topics not included in your Chess project work. This includes the following concepts:
 
 - [Command-Line Builds](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/command-line-builds/command-line-builds.md)
-- [Computer Security](Computer-Security)
+- [Computer Security](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/computer-security/computer-security.md)
 - [Concurrency](Concurrency-and-Multi-threaded-Programming)
 
 The format is multiple choice, multiple answer, and true/false. No external documents, references, persons, or sources of any kind may be referenced during the exam. The exam is proctored using [Honorlock](https://honorlock.com/).
