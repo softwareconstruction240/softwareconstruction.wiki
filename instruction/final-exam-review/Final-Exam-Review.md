@@ -2,7 +2,7 @@
 
 This exam covers the topics not included in your Chess project work. This includes the following concepts:
 
-- [Command-Line Builds](Command-line-Builds)
+- [Command-Line Builds](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/command-line-builds/command-line-builds.md)
 - [Computer Security](Computer-Security)
 - [Concurrency](Concurrency-and-Multi-threaded-Programming)
 

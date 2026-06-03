@@ -75,7 +75,7 @@ The course content is divided into multiple topics that you should strive to mas
 - ☑ [Phase 6: Chess Gameplay](♕-Phase-6-‐-Chess-Gameplay)
 - [Computer Security](Computer-Security)
 - [Concurrency](Concurrency-and-Multi-threaded-Programming)
-- [Command line tools](Command-line-Builds)
+- [Command line tools](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/command-line-builds/command-line-builds.md)
 - [AWS Chess Server](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/aws-chess-server/aws-chess-server.md)
 
 ## Final
