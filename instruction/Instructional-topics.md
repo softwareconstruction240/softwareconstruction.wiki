@@ -62,7 +62,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Phase 4: Getting Started](Getting-Started-‐-Phase-4)
 - ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
 - [Logging](Logging)
-- [Debugging](Debugging)
+- [Debugging](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/debugging/debugging.md)
 - [Defensive Programming](Defensive-Programming)
 
 ## Client

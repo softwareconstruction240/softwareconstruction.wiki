@@ -213,7 +213,7 @@ If a `UserGameCommand` is invalid (e.g. invalid authToken or gameID doesn’t ex
 
 - [Console UI](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/console-ui/console-ui.md): Reading from the keyboard and writing out fancy text.
 - [WebSocket](WebSocket): Making WebSocket client and server requests.
-- [Debugging](Debugging): Debugging multiple applications that communication over the network is a critical software engineering skill that you will need to master to complete this phase. Make sure you review the topics on how to debug both [multiple applications](Debugging#executing-multiple-processes) and also how to debug multiple concurrent instances of the [same application](Debugging#executing-the-same-process-multiple-times).
+- [Debugging](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/debugging/debugging.md): Debugging multiple applications that communication over the network is a critical software engineering skill that you will need to master to complete this phase. Make sure you review the topics on how to debug both [multiple applications](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/debugging/debugging.md#executing-multiple-processes) and also how to debug multiple concurrent instances of the [same application](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/debugging/debugging.md#executing-the-same-process-multiple-times).
 - [Open-Closed Principle](Design-Principles#open-closed-principle): Opening WebSocket Communicator to extension of behavior.
 - [Pet Shop](🐶-Pet-Shop): Observer pattern implementation for WebSocket notifications.
 
