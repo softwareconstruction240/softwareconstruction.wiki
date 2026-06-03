@@ -42,7 +42,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 - [JSON and Serialization](JSON-and-Serialization)
 - ☑ [Phase 2: Chess Server Design](♕-Phase-2-‐-Chess-Server-Design)
-- [HTTP](Hypertext-Transfer-Protocol)
+- [HTTP](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/http/http.md)
 - [cURL](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/curl/curl.md)
 - [Web API](Web-API)
 - [Phase 3: Getting Started](Getting-Started-‐-Phase-3)
