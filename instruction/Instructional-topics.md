@@ -10,7 +10,7 @@ The course content is divided into multiple topics that you should strive to mas
 ## Getting Started
 
 - [Introduction](Introduction)
-- [Git](Git)
+- [Git](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/git/git.md)
 - [Chess](Chess)
 - [Pet Shop](🐶-Pet-Shop)
 - ☑ [Chess GitHub Repository](♕-Chess-GitHub-Repository)
@@ -27,7 +27,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Records](Java-Records)
 - [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
 - [Copying Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/copying-objects/copying-objects.md)
-- [Java Exceptions](Java-Exceptions)
+- [Java Exceptions](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/exceptions/exceptions.md)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
 - [Design Principles](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md)
@@ -35,7 +35,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
 - [Java Input and Output (IO)](Java-Input-and-Output-(IO))
-- [Java Generics](Java-Generics)
+- [Java Generics](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/generics/generics.md)
 - [Java Lambdas](Java-Lambdas)
 
 ## Server
@@ -80,4 +80,4 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Final
 
-- [Final Exam Review](Final-Exam-Review)
+- [Final Exam Review](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/final-exam-review/final-exam-review.md)

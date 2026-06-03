@@ -194,7 +194,7 @@ The starter code includes a `dataAccess.DataAccessException`. This exception sho
 >
 > For example, you might add an `AlreadyTakenException` to throw when the user tries to register an existing username.
 >
-> See [this page](Java-Exceptions) for examples of creating your own exceptions.
+> See [this page](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/exceptions/exceptions.md) for examples of creating your own exceptions.
 
 ### Example Data Access Methods
 
