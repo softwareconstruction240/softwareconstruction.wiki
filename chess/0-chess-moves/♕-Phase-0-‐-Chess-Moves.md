@@ -1,6 +1,6 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Videos](#videos)
-- [TA Tips](Chess-Tips#phase-0---chess-moves): A collection of common problems for this phase
+- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-0---chess-moves): A collection of common problems for this phase
 
 In this part of the Chess Project, you will implement a basic representation of the game of chess. This includes the setting up of the board and defining how pieces move.
 

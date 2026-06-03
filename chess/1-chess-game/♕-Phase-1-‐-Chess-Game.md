@@ -1,6 +1,6 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Videos](#videos)
-- [TA Tips](Chess-Tips#phase-1---chess-game): A collection of common problems for this phase
+- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-1---chess-game): A collection of common problems for this phase
 
 In the previous phase you implemented the board and pieces along with the rules for setting up the board and moving pieces. In this phase you will implement the `ChessGame` so that you can play a game by making moves and determining check, stalemate, and checkmate.
 

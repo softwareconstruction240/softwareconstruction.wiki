@@ -1,6 +1,6 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Videos](#videos)
-- [TA Tips](Chess-Tips#phase-4---database): A collection of common problems for this phase
+- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-4---database): A collection of common problems for this phase
 
 In this part of the Chess project, you will create a MySQL implementation of your Data Access interface and start calling it from your services. This enables the ability to store data persistently in a MySQL database instead of storing data in main memory. You will also write unit tests using JUnit for your DAO classes. This involves the following steps:
 

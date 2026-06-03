@@ -1,6 +1,6 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Videos](#videos)
-- [TA Tips](Chess-Tips#phase-6---gameplay): A collection of common problems for this phase
+- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-6---gameplay): A collection of common problems for this phase
 
 For the final part of the Chess Project, you will implement gameplay. Gameplay will use WebSocket to communicate between client and server (instead of Web APIs). When a user begins playing or observes a game, their client should establish a WebSocket connection with the server. The WebSocket connection exchanges messages between client and server (and vice versa). Figure 1 shows a recommended design for the chess client.
 
@@ -239,7 +239,7 @@ To pass off this assignment submit your work to the course [auto-grading](https:
 
 #### Passoff Common Problems
 
-Before coming to passoff with a TA, check to make sure your code functions properly and doesn't have any of these common problems past students have had. [Phase 6 Passoff Common Problems](Chess-Tips#passoff-frequently-encountered-problems-1)
+Before coming to passoff with a TA, check to make sure your code functions properly and doesn't have any of these common problems past students have had. [Phase 6 Passoff Common Problems](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#passoff-frequently-encountered-problems-1)
 
 ### Grading Rubric
 
