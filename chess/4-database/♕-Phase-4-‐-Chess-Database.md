@@ -93,7 +93,7 @@ You will want to carefully consider the need for a Gson type adapter when you do
 - [MYSQL](MySQL): Getting MySQL installed.
 - [SQL](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-sql/db-sql.md): Using SQL statements.
 - [JDBC](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-jdbc/db-jdbc.md): Using SQL from Java including type adapters.
-- [Liskov Substitution Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#liskov-substitution-principle): Fully implementing DAO interfaces.
+- [Liskov Substitution Principle](Design-Principles#liskov-substitution-principle): Fully implementing DAO interfaces.
 - [Pet Shop](🐶-Pet-Shop): Multiple DataAccess implementations.
 
 ## ☑ Deliverable
