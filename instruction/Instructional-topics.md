@@ -31,7 +31,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
 - [Design Principles](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md)
-- [Java Inner Classes](Java-Inner-Classes)
+- [Java Inner Classes](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/inner-classes/inner-classes.md)
 - [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
 - [Java Input and Output (IO)](Java-Input-and-Output-(IO))
