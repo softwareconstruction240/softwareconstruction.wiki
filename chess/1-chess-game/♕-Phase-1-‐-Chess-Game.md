@@ -10,6 +10,7 @@ Complete the [Getting Started](Getting-Started-‐-Phase-1) instructions before 
 ## Code Class Structure
 
 ```mermaid
+%%{init: { 'theme': 'neutral', 'themeVariables': { 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
 
 classDiagram
 
