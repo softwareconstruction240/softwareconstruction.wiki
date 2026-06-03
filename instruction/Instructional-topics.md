@@ -9,7 +9,7 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Getting Started
 
-- [Introduction](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/introduction/introduction.md)
+- [Introduction](Introduction)
 - [Git](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/git/git.md)
 - [Chess](Chess)
 - [Pet Shop](🐶-Pet-Shop)
@@ -25,13 +25,13 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Object Class](Java-Object-Class)
 - [Classes and Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/classes-and-objects/classes-and-objects.md)
 - [Java Records](Java-Records)
-- [Interfaces and Abstract Classes](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/interfaces-abstract-classes/interfaces-and-abstract-classes.md)
+- [Interfaces and Abstract Classes](Interfaces-and-Abstract-Classes)
 - [Copying Objects](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/copying-objects/copying-objects.md)
 - [Java Exceptions](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/exceptions/exceptions.md)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
 - [Design Principles](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md)
-- [Java Inner Classes](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/inner-classes/inner-classes.md)
+- [Java Inner Classes](Java-Inner-Classes)
 - [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
 - [Java Input and Output (IO)](Java-Input-and-Output-(IO))
