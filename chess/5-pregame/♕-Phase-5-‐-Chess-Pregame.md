@@ -76,7 +76,7 @@ Even though your client does not implement gameplay yet, make sure that you can 
 
 - [Console UI](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/console-ui/console-ui.md): Reading from the keyboard and writing out fancy text.
 - [Web API](Web-API#web-client): Making HTTP client requests.
-- [Single Responsibility Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#single-responsibility-principle): Organizing many client files into comprehensible units.
+- [Single Responsibility Principle](Design-Principles#single-responsibility-principle): Organizing many client files into comprehensible units.
 - [Pet Shop](🐶-Pet-Shop): REPL implementation.
 
 ### Tips for using Unicode chess characters

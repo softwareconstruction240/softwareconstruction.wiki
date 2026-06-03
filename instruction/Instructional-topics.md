@@ -30,7 +30,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [Java Exceptions](Java-Exceptions)
 - [Java Collections](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/collections/collections.md)
 - [Object Oriented Design](Object-Oriented-Design)
-- [Design Principles](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md)
+- [Design Principles](Design-Principles)
 - [Java Inner Classes](Java-Inner-Classes)
 - [Phase 1: Getting Started](Getting-Started-‐-Phase-1)
 - ☑ [Phase 1: Chess Game](♕-Phase-1-‐-Chess-Game)
