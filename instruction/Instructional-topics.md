@@ -43,7 +43,7 @@ The course content is divided into multiple topics that you should strive to mas
 - [JSON and Serialization](JSON-and-Serialization)
 - ☑ [Phase 2: Chess Server Design](♕-Phase-2-‐-Chess-Server-Design)
 - [HTTP](Hypertext-Transfer-Protocol)
-- [cURL](cURL)
+- [cURL](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/curl/curl.md)
 - [Web API](Web-API)
 - [Phase 3: Getting Started](Getting-Started-‐-Phase-3)
 - ☑ [Phase 3: Chess Web API](♕-Phase-3-‐-Chess-Web-API)
@@ -54,10 +54,10 @@ The course content is divided into multiple topics that you should strive to mas
 
 ## Database
 
-- [Relational Model](Relational-Databases---The-Relational-Model)
+- [Relational Model](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-model/db-model.md)
 - [MySQL](MySQL)
 - [SQL](Relational-Databases---SQL)
-- [JDBC](Relational-Databases---JDBC)
+- [JDBC](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/db-jdbc/db-jdbc.md)
 - [Securing Passwords](Securing-Passwords)
 - [Phase 4: Getting Started](Getting-Started-‐-Phase-4)
 - ☑ [Phase 4: Chess Database](♕-Phase-4-‐-Chess-Database)
