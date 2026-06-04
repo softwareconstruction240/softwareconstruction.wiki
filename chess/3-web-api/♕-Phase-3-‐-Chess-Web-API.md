@@ -1,7 +1,7 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Slides: Server Implementation Tips](https://docs.google.com/presentation/d/1am-_YWoZ1AX5_oZZAORjzsLbb8dy0_2S)
 - 🖥️ [Videos](#videos)
-- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-3---web-api): A collection of common problems for this phase
+- [TA Tips](Chess-Tips#phase-3---web-api): A collection of common problems for this phase
 
 In this phase, you will create your Chess server and implement seven HTTP endpoints that the chess client will use to communicate with your server. This will include creating your server, service, and data access classes. You will also write unit tests for your service classes.
 
@@ -194,7 +194,7 @@ The starter code includes a `dataAccess.DataAccessException`. This exception sho
 >
 > For example, you might add an `AlreadyTakenException` to throw when the user tries to register an existing username.
 >
-> See [this page](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/exceptions/exceptions.md) for examples of creating your own exceptions.
+> See [this page](Java-Exceptions) for examples of creating your own exceptions.
 
 ### Example Data Access Methods
 
@@ -428,9 +428,9 @@ Once you have written the `clear` and `register` endpoints, you can run the `Sta
 ## Relevant Instruction Topics
 
 - [Web API](Web-API): Creating an HTTP server.
-- [Single Responsibility Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#single-responsibility-principle): Organizing many server responsibilities into comprehensible units
-- [Dependency Inversion Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#dependency-inversion-principle): Organizing the layers of the server.
-- [Interface Segregation Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#interface-segregation-principle): Organizing the DAO interfaces.
+- [Single Responsibility Principle](Design-Principles#single-responsibility-principle): Organizing many server responsibilities into comprehensible units
+- [Dependency Inversion Principle](Design-Principles#dependency-inversion-principle): Organizing the layers of the server.
+- [Interface Segregation Principle](Design-Principles#interface-segregation-principle): Organizing the DAO interfaces.
 - [PetShop Server Architecture](🐶-Pet-Shop): Layer organization and component architecture.
 
 ## ☑ Deliverable

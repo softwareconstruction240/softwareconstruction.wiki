@@ -1,6 +1,6 @@
 - [Chess Application Overview](Chess)
 - 🖥️ [Videos](#videos)
-- [TA Tips](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#phase-5---pregame): A collection of common problems for this phase
+- [TA Tips](Chess-Tips#phase-5---pregame): A collection of common problems for this phase
 
 In this part of the Chess Project, you will create an initial version of your Chess client. Your Chess client will be a terminal-based (i.e., console-based) program that gives the user a simple interface for playing Chess. Your client should implement all user interactions that occur outside of actually playing a game. Game play interactions will be implemented in the next phase. This includes allowing the user to display help text, register, login, list existing games, create a new game, play a game, observe a game, logout, and exit. You will also write the client code that draws the chessboard.
 
@@ -74,9 +74,9 @@ Even though your client does not implement gameplay yet, make sure that you can 
 
 ### Relevant Instruction Topics
 
-- [Console UI](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/console-ui/console-ui.md): Reading from the keyboard and writing out fancy text.
+- [Console UI](Console-User-Interface-(UI)): Reading from the keyboard and writing out fancy text.
 - [Web API](Web-API#web-client): Making HTTP client requests.
-- [Single Responsibility Principle](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/design-principles/design-principles.md#single-responsibility-principle): Organizing many client files into comprehensible units.
+- [Single Responsibility Principle](Design-Principles#single-responsibility-principle): Organizing many client files into comprehensible units.
 - [Pet Shop](🐶-Pet-Shop): REPL implementation.
 
 ### Tips for using Unicode chess characters
@@ -171,7 +171,7 @@ To pass off this assignment, first submit your work to the course [auto-grading]
 
 #### Passoff Common Problems
 
-Before coming to passoff with a TA, check to make sure your code functions properly and doesn't have any of these common problems past students have had. [Phase 5 Passoff Common Problems](https://github.com/softwareconstruction240/softwareconstruction/blob/main/instruction/chess-tips/chess-tips.md#passoff-frequently-encountered-problems)
+Before coming to passoff with a TA, check to make sure your code functions properly and doesn't have any of these common problems past students have had. [Phase 5 Passoff Common Problems](Chess-Tips#passoff-frequently-encountered-problems)
 
 ### Grading Rubric
 
