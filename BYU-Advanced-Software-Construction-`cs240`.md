@@ -9,7 +9,7 @@ Advanced software construction (CS240) helps you become responsible software eng
 - [Instruction](Instructional-topics) - Course topics
 - [Chess](Chess) - Instructions for building your application
 - [Pet Shop](🐶-Pet-Shop) - Demonstration application
-- [📅 Schedule: Dr. Wilkerson](Spring-2026-Schedule---Dr.-Wilkerson)
+- [📅 Schedule: Dr. Rodham](https://github.com/softwareconstruction240/softwareconstruction/blob/main/schedule/summer2026-rodham.md.md)
 
 ## Outcomes
 
